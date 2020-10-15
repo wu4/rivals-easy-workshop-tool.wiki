@@ -1,3 +1,10 @@
+# Automatic rules
+* `AG_SPRITE` and `AG_HURTBOX_SPRITE`: Can't be overridden. Subject to change in future releases.
+* `AG_NUM_WINDOWS`: Can be overridden with a `window` key-value pair at root level.
+* `HG_WINDOW`: Can't be overridden. Nest hitboxes in windows to associate them.
+* Window IDs.
+* Hitbox IDs. **Nested hitboxes are ordered after non-nested hitboxes.**
+
 # Key-value pairs
 Key-value pairs are defined by a key, containing alphanumeric characters, and a value, containing a Lua expression, delineated by the operator `:`.
 All key names are case-insensitive.
@@ -6,12 +13,20 @@ length: 6
 ```
 ## Omitted prefixes to variable names
 All key names have repetitive prefixes, e.g. "HG_", "AG_" and "AG_WINDOW_", omitted. They are not required, and are not valid in this language.
-### Valid key-value pairs
+### Example valid key names
+| Key name | Transpiled result |
+| -------- | ----------------- |
+| length   | AG_WINDOW_LENGTH  |
+| Lifetime | HG_LIFETIME       |
+| CATEGORY | AG_CATEGORY       |
 
-### Invalid key-value pairs
-```
-> 
-```
+### Invalid key names (will transpile successfully, but will result in unexpected behavior)
+| Key name           | Transpiled result (invalid) |
+| ------------------ | --------------------------- |
+| ag_window_length   | AG_WINDOW_AG_WINDOW_LENGTH  |
+| HG_Lifetime        | HG_HG_LIFETIME              |
+| AG_CATEGORY        | AG_AG_CATEGORY              |
+
 ## Hitbox value shortcuts
 
 In hitbox blocks, there are some shortcuts for better readability/typing:
@@ -33,7 +48,7 @@ In hitbox blocks, there are some shortcuts for better readability/typing:
 
 
 # Blocks
-Blocks are defined by indentation. Blocks can only be started after a hitbox or window statement.
+Blocks are defined by indentation. Blocks must be started after a hitbox or window statement.
 ## Windows
 Windows are defined by the operator `>`, followed by a space. A key-value pair must follow the statement.
 ```
