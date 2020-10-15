@@ -1,1 +1,3 @@
-Refer to [Atk File Specification](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification) for more details.
+(tbd)
+
+[Atk File Specification](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification)
