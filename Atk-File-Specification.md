@@ -78,7 +78,7 @@ Hitboxes are nested within windows to associate them:
 ```
 
 # Example
-`test.atk:`
+`test.atk`
 ```
 category: 2
 
@@ -90,7 +90,10 @@ category: 2
 - lifetime: 3
   shape: 0
 ```
-`test.gml:`
+
+**Result:**
+
+`test.gml`
 ```
 set_attack_value(AT_TEST, AG_SPRITE, sprite_get("test"));
 set_attack_value(AT_TEST, AG_HURTBOX_SPRITE, sprite_get("test_hurt"));
