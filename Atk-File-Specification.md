@@ -1,5 +1,5 @@
 # Automatic rules
-* `AG_SPRITE` and `AG_HURTBOX_SPRITE`: Can't be overridden. Subject to change in future releases.
+* `AG_SPRITE` and `AG_HURTBOX_SPRITE`: Can be overridden with `sprite` and `hurtbox_sprite` key-value pairs at root level, respectively.
 * `AG_NUM_WINDOWS`: Can be overridden with a `num_windows` key-value pair at root level.
 * `HG_WINDOW`: Can't be overridden. Nest hitboxes in windows to associate them.
 * Window IDs.
