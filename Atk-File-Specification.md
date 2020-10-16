@@ -5,6 +5,7 @@
 * Hitbox count: Can't be overridden.
 * Window IDs.
 * Hitbox IDs. **Nested hitboxes are ordered after non-nested hitboxes.**
+
 Refer to the transpiled GML for window and hitbox IDs.
 
 # Key-value pairs
