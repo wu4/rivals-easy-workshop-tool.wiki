@@ -79,7 +79,7 @@ Hitboxes are nested within windows to associate them:
 ```
 
 # Example
-`test.atk`
+`jab.atk`
 ```
 category: 2
 
@@ -94,21 +94,22 @@ category: 2
 
 **Result:**
 
-`test.gml`
+`jab.gml`
 ```
-set_attack_value(AT_TEST, AG_SPRITE, sprite_get("test"));
-set_attack_value(AT_TEST, AG_HURTBOX_SPRITE, sprite_get("test_hurt"));
-set_attack_value(AT_TEST, AG_CATEGORY, 2);
-set_attack_value(AT_TEST, AG_NUM_WINDOWS, 1);
-set_num_hitboxes(AT_TEST, 2);
+set_attack_value(AT_JAB, AG_SPRITE, sprite_get("jab"));
+set_attack_value(AT_JAB, AG_HURTBOX_SPRITE, sprite_get("jab_hurt"));
+set_attack_value(AT_JAB, AG_CATEGORY, 2);
+set_attack_value(AT_JAB, AG_NUM_WINDOWS, 1);
+set_num_hitboxes(AT_JAB, 2);
 
-set_window_value(AT_TEST, 1, AG_WINDOW_LENGTH, 6);
-set_window_value(AT_TEST, 1, AG_WINDOW_ANIM_FRAMES, 2);
+set_window_value(AT_JAB, 1, AG_WINDOW_LENGTH, 6);
+set_window_value(AT_JAB, 1, AG_WINDOW_ANIM_FRAMES, 2);
 
-set_hitbox_value(AT_TEST, 1, HG_LIFETIME, 3);
-set_hitbox_value(AT_TEST, 1, HG_SHAPE, 0);
+set_hitbox_value(AT_JAB, 1, HG_LIFETIME, 3);
+set_hitbox_value(AT_JAB, 1, HG_SHAPE, 0);
 
-set_hitbox_value(AT_TEST, 2, HG_WINDOW, 1);
-set_hitbox_value(AT_TEST, 2, HG_LIFETIME, 2);
-set_hitbox_value(AT_TEST, 2, HG_PRIORITY, 2);
+set_hitbox_value(AT_JAB, 2, HG_WINDOW, 1);
+set_hitbox_value(AT_JAB, 2, HG_LIFETIME, 2);
+set_hitbox_value(AT_JAB, 2, HG_PRIORITY, 2);
+
 ```
