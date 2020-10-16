@@ -13,7 +13,7 @@ All key names are case-insensitive.
 length: 6
 ```
 ## Omitted prefixes to variable names
-All key names have repetitive prefixes, e.g. "HG_", "AG_" and "AG_WINDOW_", omitted. They are not required, and are not valid in this language.
+Repetitive prefixes, e.g. "HG_", "AG_" and "AG_WINDOW_", have been omitted from keys. They are not required, and are not valid in this language.
 ### Example valid key names
 | Key name | Transpiled result |
 | -------- | ----------------- |
