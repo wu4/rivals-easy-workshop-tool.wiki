@@ -4,7 +4,7 @@
 * `HG_WINDOW`: Can't be overridden. Nest hitboxes in windows to associate them.
 * Hitbox count: Can't be overridden.
 * Window IDs.
-* Hitbox IDs. **Nested hitboxes are ordered after non-nested hitboxes.**
+* Hitbox IDs. **Nested hitboxes are ordered after root-level hitboxes.**
 
 Refer to the transpiled GML for window and hitbox IDs.
 
