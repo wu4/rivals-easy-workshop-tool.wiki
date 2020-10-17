@@ -180,7 +180,50 @@ set_hitbox_value(AT_FSTRONG, 2, HG_BASE_HITPAUSE, 10);
 </tr>
 </table>
 
-# Automatic rules
+# Basic grammar
+
+## Key-value pairs
+Key-value pairs are defined by a key, containing alphanumeric characters, and a value, containing a Lua expression, delineated by the operator `:`.
+All key names are case-insensitive.
+```
+length: 6
+```
+
+## Blocks
+Blocks are defined by indentation. Blocks must be started after a hitbox or window statement.
+### Windows
+Windows are defined by the operator `>`, followed by a space. A key-value pair must follow the statement.
+```
+> length: 6
+  anim_frames: 2
+```
+
+### Hitboxes
+Hitboxes are defined by the operator `-`, followed by a space. A key-value pair must follow the statement.
+```
+- lifetime: 3
+  x: 25
+  y: -50
+  w: 30
+  h: 40
+```
+
+Hitboxes are nested within windows to associate them:
+```
+> length: 6
+  anim_frames: 2
+  - lifetime: 3
+    x: 25
+    y: -50
+    w: 30
+    h: 40
+```
+
+# Features
+
+## Automatic keys
+Some keys are automatically set. Here is the list:
+
 * `AG_SPRITE` and `AG_HURTBOX_SPRITE`: Can be overridden with `sprite` and `hurtbox_sprite` key-value pairs at root level, respectively.
 * `AG_NUM_WINDOWS`: Can be overridden with a `num_windows` key-value pair at root level.
 * `HG_WINDOW`: Can't be overridden. Nest hitboxes in windows to associate them.
@@ -190,13 +233,7 @@ set_hitbox_value(AT_FSTRONG, 2, HG_BASE_HITPAUSE, 10);
 
 Refer to the transpiled GML for window and hitbox IDs.
 
-# Key-value pairs
-Key-value pairs are defined by a key, containing alphanumeric characters, and a value, containing a Lua expression, delineated by the operator `:`.
-All key names are case-insensitive.
-```
-length: 6
-```
-## Omitted prefixes to variable names
+## Omitted prefixes to key names
 Repetitive prefixes, e.g. "HG_", "AG_" and "AG_WINDOW_", have been omitted from keys. They are not required, and are not valid in this language.
 ### Example valid key names
 | Key name | Transpiled result |
@@ -232,32 +269,3 @@ In hitbox blocks, there are some shortcuts for better readability/typing:
 
 
 
-# Blocks
-Blocks are defined by indentation. Blocks must be started after a hitbox or window statement.
-## Windows
-Windows are defined by the operator `>`, followed by a space. A key-value pair must follow the statement.
-```
-> length: 6
-  anim_frames: 2
-```
-
-## Hitboxes
-Hitboxes are defined by the operator `-`, followed by a space. A key-value pair must follow the statement.
-```
-- lifetime: 3
-  x: 25
-  y: -50
-  w: 30
-  h: 40
-```
-
-Hitboxes are nested within windows to associate them:
-```
-> length: 6
-  anim_frames: 2
-  - lifetime: 3
-    x: 25
-    y: -50
-    w: 30
-    h: 40
-```
