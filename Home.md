@@ -24,18 +24,27 @@ Please refer to the [Atk File Specification](https://github.com/wu4/rivals-easy-
 
 ## Naming conventions
 
+### Basics
+
 Files are named `[attack].atk` or `[state].aseprite`/`[state].gif` (based on settings), stored in their respective directories.
 
-Example sprites folder filenames (with Aseprite sprite searching set):
+If a file is named `[state]_hurt.aseprite` and you have Hurtbox Generation enabled, it will *not* override the conversion of this file.
+
+### Examples
+
+Sprites folder filenames (with Aseprite sprite searching set):
 ```
 ftilt.aseprite
+ftilt_hurt.aseprite
 idle.aseprite
 jab.aseprite
+...
 ```
 
-Example attacks folder filenames:
+Attacks folder filenames:
 ```
 fstrong.atk
 ftilt.atk
 jab.atk
+...
 ```
