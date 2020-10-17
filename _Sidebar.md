@@ -4,3 +4,4 @@ Getting Started
 
 Atk File Specification
 * [Automatic rules](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification#automatic-rules)
+* [Key-value pairs](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification#key-value-pairs)
