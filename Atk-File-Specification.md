@@ -183,7 +183,7 @@ set_hitbox_value(AT_FSTRONG, 2, HG_BASE_HITPAUSE, 10);
 # Basic grammar
 
 ## Key-value pairs
-Key-value pairs are defined by a key, containing alphanumeric characters, and a value, containing a Lua expression, delineated by the operator `:`.
+Key-value pairs are defined by a key, containing alphanumeric characters, and a value, containing a Lua expression, delineated by the operator `:` and at least one space.
 All key names are case-insensitive.
 ```
 length: 6
