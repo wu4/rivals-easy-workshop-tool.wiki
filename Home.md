@@ -4,7 +4,7 @@
 
 When you first open the program, you will see something like this:
 
-![First time opening the program](https://github.com/wu4/rivals-easy-workshop-tool/raw/master/beginningPage.png)
+![First time opening the program](https://github.com/wu4/rivals-easy-workshop-tool/raw/master/beginningPage_1.1.png)
 
 The many folder icons with X's in them designate fields with invalid input. Mouse over each field to receive a brief description of the intended directory. **(Note: The Attacks and Sprites fields do not refer to the directories inside of a Workshop character. They are separate.)**
 
