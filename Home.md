@@ -18,11 +18,11 @@ Press this button to monitor the checked directories for changes. Whenever a fil
 
 Press this button to check if any \*.aseprite/\*.atk files have been changed since the last conversion. Unlike the Watch button, this is a one-shot action. Useful to press any time you freshly open the program if you think you've changed anything since you have last used it.
 
-# Attacks
+## Attacks
 
 Please refer to the [Atk File Specification](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification) for more details.
 
-# Naming conventions
+## Naming conventions
 
 Files are named `[attack].atk` or `[state].aseprite`, stored in their respective directories.
 
