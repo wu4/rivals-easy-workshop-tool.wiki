@@ -3,5 +3,4 @@ Getting Started
 * [Naming conventions](https://github.com/wu4/rivals-easy-workshop-tool/wiki#naming-conventions)
 
 Atk File Specification
-* [Automatic rules](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification#automatic-rules)
-* [Key-value pairs](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification#key-value-pairs)
+* [Basic grammar](https://github.com/wu4/rivals-easy-workshop-tool/wiki/Atk-File-Specification#basic-grammar)
