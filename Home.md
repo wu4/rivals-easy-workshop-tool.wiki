@@ -24,9 +24,9 @@ Please refer to the [Atk File Specification](https://github.com/wu4/rivals-easy-
 
 ## Naming conventions
 
-Files are named `[attack].atk` or `[state].aseprite`, stored in their respective directories.
+Files are named `[attack].atk` or `[state].aseprite`/`[state].gif` (based on settings), stored in their respective directories.
 
-Example sprites folder filenames:
+Example sprites folder filenames (with Aseprite sprite searching set):
 ```
 ftilt.aseprite
 idle.aseprite
