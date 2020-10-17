@@ -249,7 +249,7 @@ Repetitive prefixes, e.g. "HG_", "AG_" and "AG_WINDOW_", have been omitted from 
 | HG_Lifetime        | HG_HG_LIFETIME              |
 | AG_CATEGORY        | AG_AG_CATEGORY              |
 
-## Hitbox value shortcuts
+## Hitbox key shortcuts
 
 In hitbox blocks, there are some shortcuts for better readability/typing:
 | Shortcut | Full name             | Rivals GML equivalent    |
